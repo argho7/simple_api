@@ -9,5 +9,3 @@ Dependency :
   2) DjangoRestFramework (DRF)
 
 <a href="/requirements.txt"> Click here for REQUREMENTS.txt<a>
-
-<marquee>Under development</marquee>
